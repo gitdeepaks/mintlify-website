@@ -115,10 +115,3 @@ These colors and typography choices aim to **closely approximate Mintlify’s da
 2. Open `index.html` directly in your browser (double-click or drag into a browser window).
    - No build step, bundler, or JavaScript is required.
 
-
-
-
-
-
-
-# mintlify-website
